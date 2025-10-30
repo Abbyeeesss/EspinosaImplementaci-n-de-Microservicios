@@ -1,0 +1,7 @@
+package com.ads.custumer.exeption;
+
+public class CustomerNotFoundExeption extends RuntimeException {
+    public CustomerNotFoundExeption(String message) {
+        super(message);
+    }
+}
